@@ -40,6 +40,9 @@ step "go test" go test ./cmd/... ./internal/... ./examples/...
 # requires only ivy (D11).
 step "go vet highlight" go -C highlight vet ./...
 step "go test highlight" go -C highlight test ./...
+# The tests of src/lib/ and astro check read the files that
+# scripts/prepare.mjs makes, so it runs first, as in a clean checkout.
+step prepare node scripts/prepare.mjs
 step "node test" node --test "src/lib/*.test.mjs"
 step prettier pnpm exec prettier --check .
 step "astro check" pnpm exec astro check
