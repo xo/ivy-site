@@ -47,6 +47,6 @@ about 20 MB, and the art borders module about 1.2 MB.
 
 ## How do I report a page that ivy draws badly?
 
-Open an issue at [github.com/xo/ivy](https://github.com/xo/ivy/issues),
-with the file if its license allows it, or with a file that shows the same
-fault.
+Start a discussion at
+[github.com/xo/ivy/discussions](https://github.com/xo/ivy/discussions), with
+the file if its license allows it, or with a file that shows the same fault.

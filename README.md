@@ -32,8 +32,8 @@ this repository reads [AGENTS.md](AGENTS.md) first.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Report a fault of ivy itself at
-[github.com/xo/ivy/issues](https://github.com/xo/ivy/issues).
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report a fault of ivy itself in
+[the discussions of ivy](https://github.com/xo/ivy/discussions).
 
 ## License
 
