@@ -1,0 +1,10 @@
+slide-01.png: 1280 x 960 pixels
+slide-02.png: 1280 x 960 pixels
+slide-03.png: 1280 x 960 pixels
+slide-04.png: 1280 x 960 pixels
+slide-05.png: 1280 x 960 pixels
+slide-06.png: 1280 x 960 pixels
+slide-07.png: 1280 x 960 pixels
+slide-08.png: 1280 x 960 pixels
+slide-09.png: 1280 x 960 pixels
+slide-10.png: 1280 x 960 pixels

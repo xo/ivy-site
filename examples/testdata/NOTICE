@@ -1,0 +1,30 @@
+The sample files of the examples. Each file keeps the license of its source.
+
+math.docx
+  Source: "Office math.docx" of Aspose.Words for .NET, at commit
+  0dee8aa1aeedf25361244488643dfa5ba4344c10 of
+  https://github.com/aspose-words/Aspose.Words-for-.NET
+  License: MIT
+
+slides.pptx
+  Source: test-data/slideshow/themes.pptx of Apache POI, at commit
+  8d9b40ac4cb62b1c61759c900fb422abfeac4367 of https://github.com/apache/poi
+  License: Apache License 2.0
+
+paper.pdf
+  Source: test/pdfs/tracemonkey.pdf of pdf.js, at commit
+  60aefc5b51d526e39bbcbae1c6cb760763b65b0a of
+  https://github.com/mozilla/pdf.js
+  License: Apache License 2.0
+
+alice.epub
+  Source: "Alice's Adventures in Wonderland" by Lewis Carroll, Project
+  Gutenberg ebook 11, https://www.gutenberg.org/ebooks/11
+  License: public domain in the United States. The Project Gutenberg
+  License, which the file holds, applies to its use of the name
+  Project Gutenberg.
+
+sales.xlsx
+  Source: xlsx/testdata/chart-treemap.xlsx of ivy, at commit
+  c25991e3ae151dad79a9cca50e55feb5d9bfc05a of https://github.com/xo/ivy
+  License: MIT

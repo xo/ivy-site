@@ -1,0 +1,10 @@
+alice.epub
+  title:    Alice's Adventures in Wonderland
+  authors:  Lewis Carroll
+  producer: 
+  pages:    80
+paper.pdf
+  title:    
+  authors:  
+  producer: pdfeTeX-1.21a
+  pages:    14

@@ -1,0 +1,5 @@
+math.docx (docx, application/vnd.openxmlformats-officedocument.wordprocessingml.document): math.png, 198 x 256 pixels
+sales.xlsx (xlsx, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet): sales.png, 198 x 256 pixels
+slides.pptx (pptx, application/vnd.openxmlformats-officedocument.presentationml.presentation): slides.png, 256 x 192 pixels
+paper.pdf (pdf, application/pdf): paper.png, 198 x 256 pixels
+alice.epub (epub, application/epub+zip): alice.png, 171 x 256 pixels

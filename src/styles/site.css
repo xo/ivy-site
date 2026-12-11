@@ -1,0 +1,205 @@
+/* The colors of the site. ivy has no logo yet (D12), so the accent is a
+   green of ivy leaves. The column of the content is wider than Starlight's
+   45rem, so that a page of the gallery can show two pages side by side. */
+:root {
+  --sl-content-width: 56rem;
+  --sl-color-accent-low: #12301f;
+  --sl-color-accent: #5fc48a;
+  --sl-color-accent-high: #cdeed9;
+}
+
+:root[data-theme="light"] {
+  --sl-color-accent-low: #d5f0df;
+  --sl-color-accent: #1d7a46;
+  --sl-color-accent-high: #0d3a21;
+}
+
+/* The code blocks of Go, with the colors of the style onedark of transit
+   (D11). src/lib/highlight.mjs writes them, and each colored part has its
+   color in its style attribute. The block has the background and the default
+   color of onedark, and the frame of the code blocks of Expressive Code. */
+.ivy-code {
+  --ivy-code-fg: #abb2bf;
+  --ivy-code-bg: #282c34;
+  position: relative;
+  margin: 1rem 0;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.375rem;
+  overflow: hidden;
+  background: var(--ivy-code-bg);
+}
+
+.ivy-code__title {
+  padding: 0.35rem 1rem;
+  border-bottom: 1px solid #3e4451;
+  background: #21252b;
+  color: var(--ivy-code-fg);
+  font-family: var(--__sl-font-mono);
+  font-size: var(--sl-text-xs);
+}
+
+.ivy-code__pre {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  border: 0;
+  background: var(--ivy-code-bg);
+  color: var(--ivy-code-fg);
+  font-size: var(--sl-text-code, 0.875rem);
+  line-height: 1.6;
+  tab-size: 4;
+}
+
+.ivy-code__copy {
+  position: absolute;
+  top: 0.35rem;
+  right: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid #3e4451;
+  border-radius: 0.25rem;
+  background: #21252b;
+  color: var(--ivy-code-fg);
+  font: inherit;
+  font-size: var(--sl-text-xs);
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.ivy-code:not(.ivy-code--titled) .ivy-code__copy {
+  top: 0.5rem;
+}
+
+.ivy-code__copy:hover,
+.ivy-code__copy:focus-visible {
+  opacity: 1;
+}
+
+/* A page of the gallery: the page of ivy and the page of reference side by
+   side, with their labels, and the facts of the review below (D5). */
+.ivy-compare {
+  margin: 2rem 0;
+  scroll-margin-top: 5rem;
+}
+
+.ivy-compare__pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.ivy-compare__pair > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ivy-compare__label {
+  color: var(--sl-color-gray-2);
+  font-size: var(--sl-text-xs);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.ivy-compare img,
+.ivy-cards img,
+.ivy-shots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--sl-color-gray-5);
+  background: #fff;
+}
+
+.ivy-compare figcaption {
+  margin-top: 0.6rem;
+  font-size: var(--sl-text-sm);
+}
+
+.ivy-compare figcaption ul {
+  margin: 0.4rem 0 0;
+  padding-inline-start: 1.2rem;
+  color: var(--sl-color-gray-2);
+}
+
+/* The small images of the gallery, on the home page. */
+.ivy-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.ivy-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: var(--sl-color-gray-2);
+  font-size: var(--sl-text-xs);
+  text-decoration: none;
+}
+
+.ivy-card img {
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  object-position: top;
+}
+
+.ivy-card:hover span,
+.ivy-card:focus-visible span {
+  color: var(--sl-color-white);
+}
+
+/* The images that an example draws. */
+.ivy-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+@media (max-width: 40rem) {
+  .ivy-compare__pair {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The bar "On this page", which shows until the sidebar at the right has
+   room, at 72rem. It is lower than the 3rem of Starlight. */
+@media (max-width: 71.99rem) {
+  :root {
+    --sl-mobile-toc-height: 2.375rem;
+  }
+
+  mobile-starlight-toc summary {
+    padding-block: 0.25rem;
+  }
+
+  mobile-starlight-toc .toggle {
+    padding-block: 0.3rem;
+  }
+}
+
+/* A page with no table of contents, which is only the home page, keeps the
+   columns of the other pages, so that its content and the search box do not
+   move between pages. On a page with a table of contents, Starlight narrows
+   the main pane by the width of the sidebar at the right, and puts the
+   content at the right of that pane. These rules do the same with no
+   sidebar, and leave its place empty. --__toc-width is a variable of the
+   header of Starlight, which it sets to 0 on a page with no table of
+   contents. */
+@media (min-width: 50rem) {
+  :root:not([data-has-toc]) {
+    --__toc-width: initial;
+  }
+}
+
+@media (min-width: 72rem) {
+  :root[data-has-sidebar]:not([data-has-toc]) .main-pane {
+    --sl-content-margin-inline: auto 0;
+    width: min(
+      calc(100% - var(--sl-sidebar-width)),
+      calc(var(--sl-content-width) + (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2)
+    );
+  }
+}

@@ -1,0 +1,103 @@
+[
+    {
+        "slug": "word-office-math",
+        "document": "aspose/docx/office-math.docx",
+        "page": 1,
+        "title": "Word, with equations of Office Math",
+        "caption": "A Word document whose equations are Office Math, laid out by the math engine of ivy.",
+        "og": true
+    },
+    {
+        "slug": "word-97-diagram",
+        "document": "poi/doc/mark-authors-table.doc",
+        "page": 2,
+        "title": "Word 97, a diagram of shapes in the text",
+        "caption": "A binary .doc file of Word 97 to 2003, with a diagram of circles, arrows and text."
+    },
+    {
+        "slug": "excel-treemap",
+        "document": "repo/xlsx/chart-treemap.xlsx",
+        "page": 1,
+        "title": "Excel, a sheet with a treemap chart",
+        "caption": "A sheet printed as Excel prints it, with a treemap chart of Office 2016."
+    },
+    {
+        "slug": "powerpoint-chart",
+        "document": "poi/pptx/custom-geometry.pptx",
+        "page": 3,
+        "title": "PowerPoint, a slide with a chart",
+        "caption": "A slide with a picture, a column chart and the text of its theme.",
+        "og": true
+    },
+    {
+        "slug": "powerpoint-gradient",
+        "document": "poi/pptx/themes.pptx",
+        "page": 10,
+        "title": "PowerPoint, a background of the theme",
+        "caption": "A slide whose background is a gradient of its theme, with the title of its layout."
+    },
+    {
+        "slug": "pdf-paper",
+        "document": "pdfjs/pdf/tracemonkey.pdf",
+        "page": 1,
+        "title": "PDF, a paper in two columns",
+        "caption": "The first page of a paper that pdfTeX made, with its embedded Type 1 fonts."
+    },
+    {
+        "slug": "epub-cover",
+        "document": "gutenberg/epub/pg11-images-3.epub [A4]",
+        "page": 1,
+        "title": "EPUB, the cover of a book",
+        "caption": "The cover of Alice's Adventures in Wonderland from Project Gutenberg, on A4 paper, compared with calibre.",
+        "og": true
+    },
+    {
+        "slug": "latex-sample",
+        "document": "latex2e/tex/sample2e.tex",
+        "page": 1,
+        "title": "LaTeX, the sample document of LaTeX",
+        "caption": "sample2e.tex, set by the TeX engine of ivy in Go, compared with pdfLaTeX."
+    },
+    {
+        "slug": "opendocument-shapes",
+        "document": "libreoffice/odp/shapes-test.odp",
+        "page": 2,
+        "title": "OpenDocument, a slide of shapes",
+        "caption": "Stars, scrolls and other preset shapes of an OpenDocument presentation, compared with LibreOffice."
+    },
+    {
+        "slug": "visio-use-cases",
+        "document": "poi/vsdx/60489.vsdx",
+        "page": 1,
+        "title": "Visio, a diagram of use cases",
+        "caption": "A Visio drawing with the master shapes of its stencil: actors, ellipses and a system boundary."
+    },
+    {
+        "slug": "visio-binary",
+        "document": "poi/vsd/44501e.vsd",
+        "page": 1,
+        "title": "Visio, a binary diagram",
+        "caption": "A binary .vsd file of Visio 2000 to 2010, with its boxes, connectors and labels."
+    },
+    {
+        "slug": "illustrator-go-logo",
+        "document": "golang/ai/go-logo-versions.ai",
+        "page": 2,
+        "title": "Adobe Illustrator, the Go logo",
+        "caption": "An artboard of the Illustrator file of the Go logo, compared with MuPDF."
+    },
+    {
+        "slug": "photoshop-effects",
+        "document": "psd-tools/psd/layer-effects.psd",
+        "page": 1,
+        "title": "Photoshop, layer effects",
+        "caption": "The composite image of a Photoshop file with shadows, glows, strokes and overlays."
+    },
+    {
+        "slug": "emf-wrench",
+        "document": "poi/emf/wrench.emf",
+        "page": 1,
+        "title": "EMF, a drawing of a wrench",
+        "caption": "An Enhanced Metafile with paths, gradients and fills, compared with GDI+ on Windows."
+    }
+]

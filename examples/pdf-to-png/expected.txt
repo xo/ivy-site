@@ -1,0 +1,4 @@
+../testdata/paper.pdf has 14 pages
+page-001.png: 1275 x 1650 pixels
+page-002.png: 1275 x 1650 pixels
+page-003.png: 1275 x 1650 pixels

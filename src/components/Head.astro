@@ -1,0 +1,26 @@
+---
+// Starlight's head, with the link to the Markdown twin of the page, for
+// agents (D9), the structured data of the page for search engines (D8), and
+// the copy button of the code blocks of Go.
+import Default from "@astrojs/starlight/components/Head.astro";
+import { structuredData } from "../lib/seo";
+
+const path = Astro.url.pathname.replace(/\/$/, "");
+const twin = (path === "" ? "/index" : path) + ".md";
+const route = Astro.locals.starlightRoute;
+const data = structuredData({
+  site: Astro.site ?? new URL("https://ivy.xoxo.sh"),
+  path: Astro.url.pathname,
+  title: route.entry.data.title,
+  description: route.entry.data.description ?? "",
+});
+---
+
+<Default>
+  <slot />
+</Default>
+<link rel="alternate" type="text/markdown" href={twin} title="This page as Markdown" />
+<script type="application/ld+json" is:inline set:html={JSON.stringify(data)} />
+<script>
+  import "../scripts/code.ts";
+</script>
