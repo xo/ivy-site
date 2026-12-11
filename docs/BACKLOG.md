@@ -38,11 +38,10 @@ The work that the models named on 2026-12-11 for after the site is live
 
 1. Verify the site in Google Search Console and Bing Webmaster Tools, and
    send them the sitemap.
-2. Link the site from the `README.md` of ivy.
-3. Make the package comments of ivy on pkg.go.dev link to the site, and add
+2. Make the package comments of ivy on pkg.go.dev link to the site, and add
    runnable examples (`Example` functions) to the packages of ivy.
-4. Propose ivy to awesome-go, in the group of document processing.
-5. Announce the site: a post about how ivy draws documents in pure Go, then
+3. Propose ivy to awesome-go, in the group of document processing.
+4. Announce the site: a post about how ivy draws documents in pure Go, then
    r/golang, the Gophers Slack, Go Weekly and Show HN.
 
 A maintainer does each post. An agent posts nothing outside `xo`.
